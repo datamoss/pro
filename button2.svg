@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="500"
+   height="160"
+   viewBox="0 0 500 160"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1">
+    <rect
+       style="fill:#ffd5d5;stroke:#000000;stroke-width:1.21958"
+       id="rect1"
+       width="498.13876"
+       height="158.2713"
+       x="0.96249235"
+       y="0.96249998"
+       ry="79.135651" />
+    <rect
+       style="fill:#0000ff;stroke:#000000;stroke-width:1.12672"
+       id="rect2"
+       width="486.92368"
+       height="145.17149"
+       x="6.5700769"
+       y="7.1982937"
+       ry="72.585747" />
+    <text
+       xml:space="preserve"
+       style="font-size:59.8317px;font-family:'Comic Sans MS';-inkscape-font-specification:'Comic Sans MS';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#00ffff;stroke:#000000;stroke-width:2.74727;font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal"
+       x="93.267555"
+       y="47.898701"
+       id="text2"
+       transform="scale(0.81412549,1.2283119)"><tspan
+         id="tspan2"
+         x="93.267555"
+         y="47.898701"
+         style="fill:#00ffff;stroke-width:2.74727;-inkscape-font-specification:'Comic Sans MS';font-family:'Comic Sans MS';font-weight:normal;font-style:normal;font-stretch:normal;font-variant:normal">поворот нетуда</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:64.5472px;font-family:Arial;-inkscape-font-specification:Arial;text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#ffff00;stroke:#000000;stroke-width:2.9638"
+       x="72.136673"
+       y="127.14967"
+       id="text3"
+       transform="scale(1.02156,0.97889505)"><tspan
+         id="tspan3"
+         x="72.136673"
+         y="127.14967"
+         style="fill:#ffff00;stroke-width:2.9638">кнопка</tspan></text>
+    <ellipse
+       style="fill:#ff0000;stroke:#000000;stroke-width:0.615714"
+       id="path3"
+       cx="388.24051"
+       cy="108.99632"
+       rx="21.327154"
+       ry="19.756599" />
+  </g>
+</svg>

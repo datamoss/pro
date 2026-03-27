@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="500"
+   height="300"
+   viewBox="0 0 132.29166 79.375"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="image20.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.72604517"
+     inkscape:cx="397.3582"
+     inkscape:cy="340.19922"
+     inkscape:window-width="973"
+     inkscape:window-height="1040"
+     inkscape:window-x="771"
+     inkscape:window-y="301"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <rect
+     style="fill:#000000;fill-rule:evenodd;stroke-width:0.50023"
+     id="rect2"
+     width="154.87729"
+     height="88.553375"
+     x="-6.9239283"
+     y="-1.822088" />
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       style="font-size:28.7768px;line-height:0;font-family:'Franklin Gothic Medium';-inkscape-font-specification:'Franklin Gothic Medium, ';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.993603;fill:#00ff00;fill-rule:evenodd;stroke-width:33.3332;paint-order:markers stroke fill"
+       x="6.4558282"
+       y="17.20178"
+       id="text5"
+       transform="scale(0.97850809,1.021964)"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         style="stroke-width:33.3332;fill:#00ff00"
+         x="6.4558282"
+         y="17.20178">лягушка</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:6.71221px;line-height:0;font-family:'Franklin Gothic Medium';-inkscape-font-specification:'Franklin Gothic Medium, ';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.993603;fill:#008080;fill-rule:evenodd;stroke-width:7.77498;paint-order:markers stroke fill"
+       x="95.963837"
+       y="21.660019"
+       id="text6"
+       transform="scale(0.79673331,1.2551251)"><tspan
+         sodipodi:role="line"
+         id="tspan6"
+         style="stroke-width:7.77498;fill:#008080"
+         x="95.963837"
+         y="21.660019">(если ее не трогать)*</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:15.6267px;line-height:0;font-family:'Franklin Gothic Medium';-inkscape-font-specification:'Franklin Gothic Medium, ';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.993603;fill:#008080;fill-rule:evenodd;stroke-width:18.1011;paint-order:markers stroke fill"
+       x="6.3665781"
+       y="35.098965"
+       id="text7"
+       transform="scale(0.96281647,1.0386195)"><tspan
+         sodipodi:role="line"
+         id="tspan7"
+         style="stroke-width:18.1011;fill:#008080"
+         x="6.3665781"
+         y="35.098965">растет на</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:53.9844px;line-height:0;font-family:'Franklin Gothic Medium';-inkscape-font-specification:'Franklin Gothic Medium, ';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;opacity:0.993603;fill:#ff0000;fill-rule:evenodd;stroke-width:62.5321;paint-order:markers stroke fill"
+       x="14.16953"
+       y="84.837357"
+       id="text8"
+       transform="scale(1.0945048,0.9136552)"><tspan
+         sodipodi:role="line"
+         id="tspan8"
+         style="stroke-width:62.5321;fill:#ff0000"
+         x="14.16953"
+         y="84.837357">20%</tspan></text>
+  </g>
+</svg>
